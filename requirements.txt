@@ -1,0 +1,31 @@
+# Smart Home Energy Monitoring System
+# Python 3.10 Compatible
+
+# Data Processing
+pandas>=1.5.3,<2.2
+
+# Visualization & Charts
+matplotlib>=3.6.0,<3.9
+
+# PDF Report Generation
+fpdf2>=2.7.6,<3.0
+
+# MQTT Communication
+paho-mqtt>=1.6.1,<2.0
+
+# Optional Terminal UI
+# rich>=13.0.0
+
+# Optional Local MQTT Broker
+# hbmqtt>=0.9.6
+
+# Standard Library Modules (No Installation Required)
+# csv
+# json
+# os
+# sys
+# time
+# random
+# math
+# datetime
+# pathlib
