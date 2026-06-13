@@ -1,0 +1,219 @@
+{
+  "last_reading": {
+    "timestamp": "2026-06-13 16:07:19",
+    "voltage_v": 225.54,
+    "current_a": 0.283,
+    "power_w": 58.29,
+    "energy_kwh": 2.590988,
+    "cost_inr": 20.7279,
+    "appliance": "LED Lights (5 rooms)",
+    "alert": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-06-13 16:07:00",
+      "voltage_v": 234.08,
+      "current_a": 0.827,
+      "power_w": 167.81,
+      "energy_kwh": 0.984932,
+      "cost_inr": 7.8795,
+      "appliance": "Refrigerator",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:01",
+      "voltage_v": 230.11,
+      "current_a": 0.267,
+      "power_w": 56.5,
+      "energy_kwh": 1.041432,
+      "cost_inr": 8.3315,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:02",
+      "voltage_v": 231.47,
+      "current_a": 0.201,
+      "power_w": 39.64,
+      "energy_kwh": 1.081068,
+      "cost_inr": 8.6485,
+      "appliance": "Idle / Standby",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:03",
+      "voltage_v": 233.64,
+      "current_a": 0.285,
+      "power_w": 58.49,
+      "energy_kwh": 1.139554,
+      "cost_inr": 9.1164,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:04",
+      "voltage_v": 232.57,
+      "current_a": 0.33,
+      "power_w": 66.83,
+      "energy_kwh": 1.206382,
+      "cost_inr": 9.6511,
+      "appliance": "Ceiling Fan",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:05",
+      "voltage_v": 229.64,
+      "current_a": 0.517,
+      "power_w": 114.69,
+      "energy_kwh": 1.321073,
+      "cost_inr": 10.5686,
+      "appliance": "Smart TV",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:06",
+      "voltage_v": 232.33,
+      "current_a": 0.781,
+      "power_w": 169.79,
+      "energy_kwh": 1.490862,
+      "cost_inr": 11.9269,
+      "appliance": "Refrigerator",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:07",
+      "voltage_v": 232.84,
+      "current_a": 0.261,
+      "power_w": 54.43,
+      "energy_kwh": 1.54529,
+      "cost_inr": 12.3623,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:08",
+      "voltage_v": 228.94,
+      "current_a": 0.209,
+      "power_w": 39.97,
+      "energy_kwh": 1.585256,
+      "cost_inr": 12.682,
+      "appliance": "Idle / Standby",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:09",
+      "voltage_v": 230.45,
+      "current_a": 0.283,
+      "power_w": 57.16,
+      "energy_kwh": 1.642415,
+      "cost_inr": 13.1393,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:10",
+      "voltage_v": 232.34,
+      "current_a": 0.371,
+      "power_w": 75.54,
+      "energy_kwh": 1.717957,
+      "cost_inr": 13.7437,
+      "appliance": "Ceiling Fan",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:11",
+      "voltage_v": 226.39,
+      "current_a": 0.577,
+      "power_w": 120.39,
+      "energy_kwh": 1.838345,
+      "cost_inr": 14.7068,
+      "appliance": "Smart TV",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:12",
+      "voltage_v": 228.36,
+      "current_a": 0.784,
+      "power_w": 161.35,
+      "energy_kwh": 1.999691,
+      "cost_inr": 15.9975,
+      "appliance": "Refrigerator",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:13",
+      "voltage_v": 227.15,
+      "current_a": 0.299,
+      "power_w": 61.12,
+      "energy_kwh": 2.060807,
+      "cost_inr": 16.4865,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:14",
+      "voltage_v": 226.94,
+      "current_a": 0.199,
+      "power_w": 39.01,
+      "energy_kwh": 2.099816,
+      "cost_inr": 16.7985,
+      "appliance": "Idle / Standby",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:15",
+      "voltage_v": 227.06,
+      "current_a": 0.288,
+      "power_w": 58.32,
+      "energy_kwh": 2.15814,
+      "cost_inr": 17.2651,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:16",
+      "voltage_v": 225.91,
+      "current_a": 0.388,
+      "power_w": 80.16,
+      "energy_kwh": 2.2383,
+      "cost_inr": 17.9064,
+      "appliance": "Ceiling Fan",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:17",
+      "voltage_v": 226.87,
+      "current_a": 0.644,
+      "power_w": 134.6,
+      "energy_kwh": 2.372896,
+      "cost_inr": 18.9832,
+      "appliance": "Smart TV",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:18",
+      "voltage_v": 226.11,
+      "current_a": 0.801,
+      "power_w": 159.8,
+      "energy_kwh": 2.532694,
+      "cost_inr": 20.2616,
+      "appliance": "Refrigerator",
+      "alert": false
+    },
+    {
+      "timestamp": "2026-06-13 16:07:19",
+      "voltage_v": 225.54,
+      "current_a": 0.283,
+      "power_w": 58.29,
+      "energy_kwh": 2.590988,
+      "cost_inr": 20.7279,
+      "appliance": "LED Lights (5 rooms)",
+      "alert": false
+    }
+  ],
+  "total_energy_kwh": 2.590988,
+  "total_cost_inr": 20.7279,
+  "alert_count": 0,
+  "mode": "normal",
+  "generated_at": "2026-06-13T16:07:19.848401"
+}
