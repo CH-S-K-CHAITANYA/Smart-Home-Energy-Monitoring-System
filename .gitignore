@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# Generated outputs (too large / session-specific)
+data/*.csv
+outputs/*.csv
+reports/*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+docs/CALIBRATION_REPORT.md
+docs/GITHUB_STRATEGY.md
+docs/INTERVIEW_PREP.md
+dashboard/index2.html
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino build artifacts
+arduino_code/*.elf
+arduino_code/*.hex
+arduino_code/*.map
+
+# Keep empty placeholder folders
+!data/.gitkeep
+!outputs/.gitkeep
+!images/.gitkeep
+!reports/.gitkeep
